@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 2.2.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 2.2.3 — 2026-11-19
 
 - La 320 px, în limbile cu texte mai lungi (italiană, spaniolă, portugheză, maghiară): lista „format audio” nu mai provoacă derulare orizontală, iar butoanele „Ton pur / Binaural / Izocronic” trec pe un rând nou în loc să fie tăiate, în toate limbile în afară de română (constatat de bateria adversarială din 19 noiembrie 2026, verificat înainte/după)
