@@ -67,7 +67,7 @@ Lade `index.html` herunter und öffne sie im Browser; sie funktioniert vollstän
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 Exportierte Stücke (Audio, MIDI) werden unter CC0 1.0 freigegeben: frei nutzbar, auch kommerziell, ohne Namensnennung. Die MIT-Lizenz gilt nur für den App-Code.
 

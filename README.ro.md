@@ -73,9 +73,9 @@ Descarcă `index.html` și deschide-l în browser; funcționează complet fără
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
-Piesele exportate (audio, MIDI) sunt eliberate sub CC0 1.0: le poți folosi liber, inclusiv comercial, fără atribuire. Licența MIT se aplică doar codului aplicației.
+Piesele exportate (audio, MIDI) sunt eliberate sub CC0 1.0: le poți folosi liber, inclusiv comercial, fără atribuire. Licența Apache-2.0 se aplică doar codului aplicației.
 
 ## Audit
 
