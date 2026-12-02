@@ -69,7 +69,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben; teljesen inte
 
 Apache-2.0 — lásd a LICENSE fájlt
 
-Az exportált darabok (hang, MIDI) CC0 1.0 alatt szabadok: szabadon felhasználhatók, kereskedelmi célra is, hivatkozás nélkül. Az MIT licenc csak az alkalmazás kódjára vonatkozik.
+Az exportált darabok (hang, MIDI) CC0 1.0 alatt szabadok: szabadon felhasználhatók, kereskedelmi célra is, hivatkozás nélkül. Az Apache-2.0 licenc csak az alkalmazás kódjára vonatkozik.
 
 ## Audit
 

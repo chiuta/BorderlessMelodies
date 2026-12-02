@@ -69,7 +69,7 @@ Scarica `index.html` e aprilo nel browser; funziona completamente senza internet
 
 Apache-2.0 — vedi il file LICENSE
 
-I brani esportati (audio, MIDI) sono rilasciati con CC0 1.0: usali liberamente, anche a scopo commerciale, senza attribuzione. La licenza MIT riguarda solo il codice dell’app.
+I brani esportati (audio, MIDI) sono rilasciati con CC0 1.0: usali liberamente, anche a scopo commerciale, senza attribuzione. La licenza Apache-2.0 riguarda solo il codice dell’app.
 
 ## Audit
 
