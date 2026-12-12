@@ -17,8 +17,8 @@
   "storageKeys": [
     "borderlessmelodies.sessions"
   ],
-  "sizeBytes": 1047399,
-  "sha256": "9f530b1a3cefe1ee368d4e8831209df197570bfc411fa6e1e562c2947b0f2e40",
+  "sizeBytes": 1049195,
+  "sha256": "b060fe0ccdef6d8844d995e0e226dc46e38e94474da0d229b22481ec5896e73d",
   "csp": {
     "present": true,
     "directives": {
@@ -71,7 +71,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://borderlessmelodies.chiuta.ro/sitemap.xml
