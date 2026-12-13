@@ -69,7 +69,7 @@ Descarregue `index.html` e abra-o no navegador; funciona completamente sem inter
 
 Apache-2.0 — ver o ficheiro LICENSE
 
-As peças exportadas (áudio, MIDI) são libertadas sob CC0 1.0: usa-as livremente, inclusive comercialmente, sem atribuição. A licença MIT cobre apenas o código da aplicação.
+As peças exportadas (áudio, MIDI) são libertadas sob CC0 1.0: usa-as livremente, inclusive comercialmente, sem atribuição. A licença Apache-2.0 cobre apenas o código da aplicação.
 
 ## Auditoria
 
