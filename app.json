@@ -17,13 +17,13 @@
   "storageKeys": [
     "borderlessmelodies.sessions"
   ],
-  "sizeBytes": 1081802,
-  "sha256": "2ec20104f47eaf238ef359807c2aeaa30a3087f2b89f2b975e022a10f570c3af",
+  "sizeBytes": 1084240,
+  "sha256": "c0967967668ac9df61a4cfd69d58007234f0417f827478aeec2b7ed600a268cf",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
