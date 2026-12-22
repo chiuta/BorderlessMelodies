@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "BorderlessMelodies",
+  "slug": "borderlessmelodies",
   "name": "Borderless Melodies — Original Music Generator",
   "version": "2.2.5",
   "updated": "2026-12-13",
@@ -17,13 +17,13 @@
   "storageKeys": [
     "borderlessmelodies.sessions"
   ],
-  "sizeBytes": 1084241,
-  "sha256": "e9f15306906bd59132012ab02f6a30d7a795a8694ad0721e216eb9bbb3fb1355",
+  "sizeBytes": 1084792,
+  "sha256": "2261a99c485b5f58691c2d9c632bd77103769226e8dabafdf1a0cd5a466f4db5",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×10",
+      "script-src": "sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
