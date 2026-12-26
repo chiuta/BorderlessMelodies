@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "borderlessmelodies",
   "name": "Borderless Melodies — Original Music Generator",
-  "version": "2.2.6",
-  "updated": "2026-12-23",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Original music generated algorithmically in your browser, with optional relaxation-wave tone layers. A single HTML file, no account, no tracking.",
   "egress": [],
   "permissions": [
@@ -17,8 +17,8 @@
   "storageKeys": [
     "borderlessmelodies.sessions"
   ],
-  "sizeBytes": 1090067,
-  "sha256": "e6fe87748b3b6ebeac90b61feabe3c47d8ac8fbba4eb859222e4c5a5e7e15cb2",
+  "sizeBytes": 1090746,
+  "sha256": "c6c299ecb5ca978ac0dc049bf2c82816c990fb854cc5cfa116ba0b23352fe1d4",
   "csp": {
     "present": true,
     "directives": {
