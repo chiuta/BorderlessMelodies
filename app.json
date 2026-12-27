@@ -15,7 +15,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [
-    "borderlessmelodies.sessions"
+    "borderlessmelodies.sessions",
+    "borderlessmelodies.genres"
   ],
   "sizeBytes": 1091505,
   "sha256": "a5adabe88b63f8dfd52ce0a59346b9bf7c4b9950f78e1a68f13fefca97fd6053",
